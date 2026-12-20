@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+# Native projects are generated in CI by `npx expo prebuild`.
+# Remove these two lines if you want to commit the generated native code.
+/android
+/ios

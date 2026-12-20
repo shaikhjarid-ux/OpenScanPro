@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "OpenScan Pro",
+    "slug": "openscan-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0D10",
+    "newArchEnabled": false,
+    "android": {
+      "package": "org.openscan.pro",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "OpenScan Pro imports photos from your gallery so you can turn them into scans.",
+          "cameraPermission": "OpenScan Pro uses the camera to scan documents."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "OpenScan Pro uses biometrics to unlock your private documents."
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 24
+          }
+        }
+      ]
+    ]
+  }
+}
